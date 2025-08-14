@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!--
+  Page présentant les tarifs et les modalités de réservation du Mas des Oliviers.  
+  Un formulaire simple permet de faire une demande de devis ou de réservation.
+-->
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarifs &amp; réservation – Mas des Oliviers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-eOa3HlGqqLaP61FctNkGjC7wK0l09UOlgP7EJQG4qK1wjSUXei+fYFsiifBZWx4wihZJnttQlPqgS5S+cuSs/Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- Écran de chargement -->
+    <div id="loading-screen">
+      <div class="spinner"></div>
+    </div>
+
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo"
+          ><img src="assets/images/logo.png" alt="Le Mas des Oliviers"
+        /></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cuisine.html">Cuisine</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="patio.html">Patio</a></li>
+            <li><a href="bar.html">Bar festif</a></li>
+            <li><a href="traiteur.html">Traiteur</a></li>
+            <li><a href="tarifs.html" class="active">Tarifs &amp; Réservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="burger" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </header>
+    
+    <main>
+      <!-- Héros -->
+      <section
+        class="hero"
+        style="background-image: url('assets/images/mas-des-olivier-serignan-du-comtat-14-58d9718b394a26ca78afe2215610c0ec.jpg')"
+      >
+        <div class="overlay">
+          <h1>Tarifs &amp; réservation</h1>
+          <p>Obtenez un devis personnalisé pour votre séjour ou votre événement</p>
+        </div>
+      </section>
+
+      <!-- Tableau des tarifs et informations -->
+      <section class="section-padding">
+        <div class="container narrow">
+          <h2>Nos tarifs</h2>
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Période</th>
+                <th>Semaine (7 nuits)</th>
+                <th>Week‑end (2 nuits)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Basse saison (15 septembre au 30 juin)</td>
+                <td>4 000 €</td>
+                <td>100 € / personne (min. 12 pers.)</td>
+              </tr>
+              <tr>
+                <td>Haute saison (juillet &amp; août)</td>
+                <td>5 000 €</td>
+                <td>100 € / personne (min. 12 pers.)</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Nous privilégions des locations de deux semaines en juillet et août,
+            mais des séjours d’une semaine peuvent être envisagés hors saison selon
+            les disponibilités.
+          </p>
+          <p>
+            Un forfait ménage de fin de séjour de 250 € est à prévoir. Les tarifs
+            peuvent évoluer pour les groupes de plus de 15 personnes&nbsp;:
+            contactez‑nous pour un devis personnalisé.
+          </p>
+        </div>
+      </section>
+
+      <!-- Localisation avec carte Google Maps -->
+      <section class="section-padding">
+        <div class="container narrow">
+          <h2>Localisation</h2>
+          <p>
+            Le Mas des Oliviers se situe à Sérignan du Comtat, au cœur de la
+            Provence. Retrouvez‑nous sur la carte ci‑dessous :
+          </p>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2861.158575756511!2d4.83766447620489!3d44.18319947108178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b59bab601edc23%3A0x7bf1fe4b59be3538!2sMas%20des%20Oliviers!5e0!3m2!1sfr!2sfr!4v1754643852661!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulaire de demande de devis / réservation -->
+      <section class="section-padding">
+        <div class="container narrow">
+          <h2>Demande de réservation</h2>
+          <form class="booking-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Merci pour votre message !');">
+            <div class="form-group">
+              <label for="name">Nom et prénom</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" />
+            </div>
+            <div class="form-group">
+              <label for="dates">Dates souhaitées</label>
+              <input type="text" id="dates" name="dates" placeholder="du ... au ..." />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Précisez la nature de votre séjour (vacances, mariage, séminaire...)" required></textarea>
+            </div>
+            <button type="submit" class="btn">Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <h4>Le Mas des Oliviers</h4>
+          <p>731 Chemin de Gué<br />84830 Sérignan du Comtat</p>
+          <p>Tél. : 00 33 (0)4 90 70 08 68<br />Mobile : 06 80 62 82 88</p>
+          <p>Email : <a href="mailto:simian.claude@hotmail.fr">simian.claude@hotmail.fr</a></p>
+        </div>
+        <div class="footer-right">
+          <h4>Suivez‑nous</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Mas des Oliviers 2025. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

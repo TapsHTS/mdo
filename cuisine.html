@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  Page dédiée à la cuisine du Mas des Oliviers.  
+  On y présente l'équipement haut de gamme et l'atmosphère conviviale de cet espace.
+-->
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Cuisine – Mas des Oliviers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-eOa3HlGqqLaP61FctNkGjC7wK0l09UOlgP7EJQG4qK1wjSUXei+fYFsiifBZWx4wihZJnttQlPqgS5S+cuSs/Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- Écran de chargement -->
+    <div id="loading-screen">
+      <div class="spinner"></div>
+    </div>
+
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo"
+          ><img src="assets/images/logo.png" alt="Le Mas des Oliviers"
+        /></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cuisine.html" class="active">Cuisine</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="patio.html">Patio</a></li>
+            <li><a href="bar.html">Bar festif</a></li>
+            <li><a href="traiteur.html">Traiteur</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; Réservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="burger" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Héros de la page cuisine -->
+      <section
+        class="hero"
+        style="background-image: url('assets/images/cuisine-provence-mas-des-oliviers-001-4b5c56f529307ab37dc233d9341fb57e.jpg')"
+      >
+        <div class="overlay">
+          <h1>La cuisine</h1>
+          <p>Un espace chaleureux et tout équipé pour vos repas en Provence</p>
+        </div>
+      </section>
+      
+      <!-- Description de la cuisine -->
+      <section class="section-padding">
+        <div class="container narrow">
+          <h2>Une cuisine conviviale et fonctionnelle</h2>
+          <p>
+            Très belle cuisine de 40 m² avec cheminée de cuisson, toute équipée
+            dernier confort électroménager : lave‑linge, sèche‑linge,
+            lave‑vaisselle, four électrique et micro‑ondes, plaques
+            électriques, machines à café, grille‑pain, hotte aspirante,
+            réfrigérateur américain et congélateur. De larges plans de travail
+            et une grande table accueillent vos repas en famille ou entre amis.
+          </p>
+        </div>
+      </section>
+
+      <!-- Galerie de la cuisine -->
+      <section class="gallery section-padding">
+        <div class="container">
+          <h2>En images</h2>
+          <div class="gallery-grid">
+            <img
+              src="assets/images/la-cuisine-mas-des-olivier-serignan-du-comtat-07-02eb97429696eb4195575def765a1838.jpg"
+              alt="Cuisine – vue 1"
+            />
+            <img
+              src="assets/images/la-cuisine-mas-des-olivier-serignan-du-comtat-06-a0be410eb151b3bfb17ea4cb79698db8.jpg"
+              alt="Cuisine – vue 2"
+            />
+            <img
+              src="assets/images/la-cuisine-mas-des-olivier-serignan-du-comtat-05-a9d378a2d4dbc3e75e3c5b7bc0b46b42.jpg"
+              alt="Cuisine – vue 3"
+            />
+            <img
+              src="assets/images/la-cuisine-mas-des-olivier-serignan-du-comtat-04-83306d64ce03ea2a9ddee3a423e9d9bb.jpg"
+              alt="Cuisine – vue 4"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <h4>Le Mas des Oliviers</h4>
+          <p>731 Chemin de Gué<br />84830 Sérignan du Comtat</p>
+          <p>Tél. : 00 33 (0)4 90 70 08 68<br />Mobile : 06 80 62 82 88</p>
+          <p>Email : <a href="mailto:simian.claude@hotmail.fr">simian.claude@hotmail.fr</a></p>
+        </div>
+        <div class="footer-right">
+          <h4>Suivez‑nous</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Mas des Oliviers 2025. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!--
+  Mas des Oliviers – nouveau site web
+
+  Ce fichier représente la page d'accueil de notre nouvelle version du site "Mas des Oliviers".  
+  La conception respecte les consignes fournies dans le cahier des charges : palette inspirée de la Provence, typographie contrastée
+  entre sérif moderne et sans sérif géométrique, grands visuels immersifs et micro‑animations.  
+  Chaque section est commentée pour faciliter d'éventuelles modifications ultérieures.  
+-->
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mas des Oliviers – Location de vacances en Provence</title>
+    <!-- Préconnexion pour accélérer le chargement des polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Importation des polices Playfair Display (sérif) et Poppins (sans sérif) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icônes FontAwesome pour les petites illustrations -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-eOa3HlGqqLaP61FctNkGjC7wK0l09UOlgP7EJQG4qK1wjSUXei+fYFsiifBZWx4wihZJnttQlPqgS5S+cuSs/Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Feuille de styles principale -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Manifest pour PWA -->
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- Écran de chargement -->
+    <div id="loading-screen">
+      <div class="spinner"></div>
+    </div>
+    <!-- En-tête avec navigation collante -->
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo">
+          <img src="assets/images/logo.png" alt="Le Mas des Oliviers" />
+        </a>
+        <!-- Menu de navigation principal -->
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cuisine.html">Cuisine</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="patio.html">Patio</a></li>
+            <li><a href="bar.html">Bar festif</a></li>
+            <li><a href="traiteur.html">Traiteur</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; Réservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- Bouton d'ouverture du menu pour mobile -->
+        <button class="burger" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Section de héros avec parallax -->
+      <section
+        class="hero"
+        style="background-image: url('assets/images/mas-des-oliviers-serignan-vaucluse-001.jpg')"
+      >
+        <div class="overlay">
+          <h1>Location de vacances en&nbsp;Provence</h1>
+          <p>
+            Votre mas en Provence, face au Mont&nbsp;Ventoux – Sérignan du Comtat
+          </p>
+          <a href="contact.html" class="btn">Nous contacter</a>
+        </div>
+      </section>
+
+      <!-- Présentation générale du domaine -->
+      <section class="intro section-padding">
+        <div class="container">
+          <h2>Bienvenue au Mas des Oliviers</h2>
+          <p>
+            Situé à 1 km du village de Sérignan du Comtat, face au Mont Ventoux,
+            notre mas provençal est niché au cœur d’un domaine de 8 hectares
+            entièrement clos et arboré, sans vis‑à‑vis. La demeure principale de
+            600 m², exposée plein sud, accueille jusqu’à 16 personnes grâce à
+            ses&nbsp;5&nbsp;chambres spacieuses. Idéal pour des vacances en
+            famille ou entre amis, l’espace piscine et spa sécurisé, les
+            terrasses ombragées et les nombreuses activités (pétanque, tennis
+            de table, badminton…) feront le bonheur de tous.
+          </p>
+          <p>
+            Pour vos événements privés ou professionnels, une salle de
+            réception avec bar festif, dance floor, four à pizza et verrerie
+            professionnelle peut accueillir jusqu’à 50 personnes en toute
+            convivialité. Un parking privé à l’intérieur de la propriété, un
+            étang poissonneux en pleine nature ainsi qu’une écurie pour vos
+            chevaux complètent ce cadre idyllique.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section cartes pour les différentes offres -->
+      <section class="cards section-padding">
+        <div class="container cards-grid">
+          <!-- Carte Location de vacances -->
+          <div class="card">
+            <div class="card-img">
+              <img
+                src="assets/images/mas-des-oliviers-vaucluse-serignan-001-128d71d0724710898fec25379398860b.JPG"
+                alt="Location de vacances"
+              />
+            </div>
+            <h3>Location de vacances</h3>
+            <p>
+              Séjournez jusqu’à 16 personnes au cœur de la Provence, face au
+              Mont Ventoux, dans un environnement authentique et chaleureux.
+            </p>
+            <a href="chambres.html" class="btn-secondary">Découvrir</a>
+          </div>
+          <!-- Carte Événements -->
+          <div class="card">
+            <div class="card-img">
+              <img
+                src="assets/images/evenements-mas-des-oliviers.JPG"
+                alt="Événements et mariages"
+              />
+            </div>
+            <h3>Événements &amp; mariages</h3>
+            <p>
+              Organisez vos fêtes de famille, mariages, anniversaires ou
+              séminaires dans un cadre naturel et convivial.
+            </p>
+            <a href="bar.html" class="btn-secondary">En savoir plus</a>
+          </div>
+          <!-- Carte Bar festif -->
+          <div class="card">
+            <div class="card-img">
+              <img
+                src="assets/images/bar-festif-week-end-mas-des-oliviers.JPG"
+                alt="Bar festif &amp; Week‑end"
+              />
+            </div>
+            <h3>Bar festif &amp; Week‑end</h3>
+            <p>
+              Un espace bar de 82 m² équipé et convivial pour vos week‑ends
+              festifs et vos soirées animées.
+            </p>
+            <a href="bar.html" class="btn-secondary">Voir l’espace</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Visite du domaine avec galerie horizontale -->
+      <section class="visit section-padding">
+        <div class="container">
+          <h2>Visitez le domaine</h2>
+          <p>
+            Le mas se situe en pleine campagne à 1 km du village de Sérignan du
+            Comtat, à 8 km d’Orange, 30 km de Vaison‑la‑Romaine, 36 km
+            d’Avignon et seulement 30 km du pied du Mont Ventoux. La surface
+            habitable de 500 m² et son terrain clos de 8 ha sans vis‑à‑vis
+            constituent un véritable havre de paix.
+          </p>
+          <!-- Galerie horizontale défilante -->
+          <div class="gallery-horizontal" id="gallery-home">
+            <div class="gallery-track">
+              <img
+                src="assets/images/mas-des-olivier-serignan-du-comtat-02-b30d78743d45317502f758aeea0ad8dc.jpg"
+                alt="Vue du domaine 1"
+              />
+              <img
+                src="assets/images/mas-des-olivier-serignan-du-comtat-03-3d1a06bc5c2cefa5a3274aadac2254b6.jpg"
+                alt="Vue du domaine 2"
+              />
+              <img
+                src="assets/images/mas-des-olivier-serignan-du-comtat-04-68f6b31e2ece25fa3462d652fbfc8eae.jpg"
+                alt="Vue du domaine 3"
+              />
+              <img
+                src="assets/images/mas-des-olivier-serignan-du-comtat-05-1d95db0bdab8a029c6877e60ead3a4e3.jpg"
+                alt="Vue du domaine 4"
+              />
+              <img
+                src="assets/images/mas-des-olivier-serignan-du-comtat-07-e2814a25501ca8b4fd3f49e2f7045aa0.jpg"
+                alt="Vue du domaine 5"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <h4>Le Mas des Oliviers</h4>
+          <p>731 Chemin de Gué<br />84830 Sérignan du Comtat</p>
+          <p>Tél. : 00 33 (0)4 90 70 08 68<br />Mobile : 06 80 62 82 88</p>
+          <p>Email : <a href="mailto:simian.claude@hotmail.fr">simian.claude@hotmail.fr</a></p>
+        </div>
+        <div class="footer-right">
+          <h4>Suivez‑nous</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Mas des Oliviers 2025. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <!-- Script principal -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

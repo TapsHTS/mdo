@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!--
+  Page présentant le salon du Mas des Oliviers.  
+  Une pièce majestueuse dédiée à la détente et aux soirées conviviales.
+-->
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le salon – Mas des Oliviers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-eOa3HlGqqLaP61FctNkGjC7wK0l09UOlgP7EJQG4qK1wjSUXei+fYFsiifBZWx4wihZJnttQlPqgS5S+cuSs/Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- Écran de chargement -->
+    <div id="loading-screen">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- En-tête -->
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo"
+          ><img src="assets/images/logo.png" alt="Le Mas des Oliviers"
+        /></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cuisine.html">Cuisine</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="salon.html" class="active">Salon</a></li>
+            <li><a href="patio.html">Patio</a></li>
+            <li><a href="bar.html">Bar festif</a></li>
+            <li><a href="traiteur.html">Traiteur</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; Réservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="burger" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </header>
+    
+    <main>
+      <!-- Héros -->
+      <section
+        class="hero"
+        style="background-image: url('assets/images/le-salon-mas-des-olivier-serignan-du-comtat-01-1c8214e0f0ee2d9d2ffe45a0bfab49d4.jpg')"
+      >
+        <div class="overlay">
+          <h1>Le salon</h1>
+          <p>Un espace majestueux pour des moments inoubliables</p>
+        </div>
+      </section>
+
+      <!-- Description -->
+      <section class="section-padding">
+        <div class="container narrow">
+          <h2>Un salon spacieux et élégant</h2>
+          <p>
+            Magnifique salon de 100 m² comprenant un grand écran vidéo, un
+            magnétoscope, un lecteur CD et DVD, ainsi qu’une chaîne hi‑fi. Une
+            vidéothèque et une discothèque bien fournies vous permettront de
+            profiter de soirées cinéma ou musicales dans une ambiance feutrée.
+          </p>
+          <p>
+            Une imposante cheminée centrale apporte chaleur et convivialité et un
+            canapé en cuir de plus de neuf mètres invite à la détente. Pour le
+            plaisir des yeux et pour une meilleure détente, un grand aquarium
+            abrite des poissons exotiques colorés.
+          </p>
+        </div>
+      </section>
+
+      <!-- Galerie -->
+      <section class="gallery section-padding">
+        <div class="container">
+          <h2>Le salon en images</h2>
+          <div class="gallery-grid">
+            <img
+              src="assets/images/le-salon-mas-des-olivier-serignan-du-comtat-02-902a1c595b82c1560d5cfb1c64006ba5.jpg"
+              alt="Salon – vue 1"
+            />
+            <img
+              src="assets/images/le-salon-mas-des-olivier-serignan-du-comtat-03-9d149b61ca92f6e4cb740f133d8264e0.jpg"
+              alt="Salon – vue 2"
+            />
+            <img
+              src="assets/images/le-salon-mas-des-olivier-serignan-du-comtat-04-7f99fc0a1eb2203198334f93d244c4dc.jpg"
+              alt="Salon – vue 3"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <h4>Le Mas des Oliviers</h4>
+          <p>731 Chemin de Gué<br />84830 Sérignan du Comtat</p>
+          <p>Tél. : 00 33 (0)4 90 70 08 68<br />Mobile : 06 80 62 82 88</p>
+          <p>Email : <a href="mailto:simian.claude@hotmail.fr">simian.claude@hotmail.fr</a></p>
+        </div>
+        <div class="footer-right">
+          <h4>Suivez‑nous</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Mas des Oliviers 2025. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
